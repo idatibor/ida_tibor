@@ -1,0 +1,42 @@
+@charset"utf-8";
+/* CSS Document */
+p {
+	color:green;
+	font-family: Constantia, "Ludida Bright", "DejVu Serif", Georgia, "serif";
+	font-size: 16px;
+	line height: 18px;
+	width: 688px;
+	background-color:#F3EFEA;
+	padding: 20px;
+}
+.paragraf_2 {color:maroon; background-color: rgba(235,224,185,0.6)}
+.novi_blok {
+	background-color: #1F3D2B;
+	padding:15px;
+	margin: 15px;
+	width:50%;
+}
+h1, h2 {
+	font-family:Gotham, "Helvetica Neue", Helvetica, Arial, "sans-serif";
+	color: #E4D5B7;
+}
+span {color: rgb(166,181,66);}
+.pozadina{
+	background-image: url("SLIKE/04.jpg")
+}
+ .drugapozadina{
+	 background-color: cadetblue;
+ }
+a:link {
+	color: black;
+	background-color: white;
+	padding: 5px;
+	line-height: 40px;
+	border: 1px solid #000000;
+}
+a:hover{
+	background-color: darkgrey;
+}
+img{
+	height: 300px
+}
